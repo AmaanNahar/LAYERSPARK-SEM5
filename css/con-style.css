@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+}
+
+.container i{
+        font-size: 70px;
+        color: #4070f4;
+}
+
+.message h1 {
+    color: #4070f4;
+    font-size: 24px;
+}
+
+.message p {
+    color: #333;
+    margin: 10px 0;
+}
+
+.btn {
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    padding: 14px 45px;
+    border: none;
+    background: #4070f4;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn:hover {
+    background-color: #265df2;
+  }
